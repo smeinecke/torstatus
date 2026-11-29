@@ -1,4 +1,4 @@
-FROM php:8.5-fpm
+FROM php:8.6-fpm
 
 RUN apt-get update
 RUN apt-get -y dist-upgrade
